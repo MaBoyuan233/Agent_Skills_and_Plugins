@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Management"
+  short_description: "Initialize or improve engineering project maintenance"
+  default_prompt: "Use $project-management to review this project and implement a maintainable workflow."
