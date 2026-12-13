@@ -1,6 +1,6 @@
 ---
 name: project-management
-description: Initialize an engineering project, audit a repository's maintenance practices, or retrofit human and agent navigation, verification, experiment tracking and safe artifact cleanup.
+description: Initialize an engineering project, audit a repository's maintenance practices, or retrofit human and agent navigation, verification, experiment tracking, terminology consistency and safe artifact cleanup.
 ---
 
 # Project management
@@ -36,6 +36,34 @@ For repeated work, first reuse an existing command. Encode deterministic checks 
 and keep judgment in task-specific skills. Give each skill a distinct trigger, inputs,
 steps, stop conditions and observable result. Test references and a realistic scenario,
 including a failure. Retire duplicate guidance when the replacement is proven.
+
+## Keep terminology consistent
+
+Inventory existing terms, abbreviations, units and public spellings before editing.
+Reuse a single human-readable glossary with stable keys. Prefer one name, an optional
+short form and at most two justified variants. Record retired forms separately.
+Distinguish similar concepts by definition, dimension, owner and example.
+
+During terminology work, preserve existing spellings in source, headers, APIs,
+databases, schemas, JSON, build files, fixtures and machine-readable outputs.
+Correct terminology in explanatory comments. Preserve directives, doctests,
+code examples and comments that tools consume. Record exact protected variants
+by glossary key and owner, separately from prose aliases. Verify them against
+the source and check the diff outside comments. Keep unlisted contracts protected.
+Treat any migration as separate work requiring explicit approval.
+
+After a manual rename, compare the glossary with its pre-edit revision by key.
+Preview all affected occurrences, including comments, docs, examples, tests,
+agent guidance and external contracts. If the edit started elsewhere, resolve
+intent in the glossary first. Synchronize unambiguous maintained prose within
+the approved scope. Preserve code spans, links, quotes, evidence, vendor and
+generated content. Discuss identifier, schema, option, unit or public output
+changes with the user before changing them. Report unresolved matches.
+
+Use the existing audit to reject ambiguous definitions and deterministic unit
+conflicts. Flag uncertain meanings for review. Check changed files routinely,
+expand to full scope on glossary changes and before releases. Test a rename,
+a conflict, a protected interface and a second pass with no further changes.
 
 ## Manage generated data
 
