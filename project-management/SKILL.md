@@ -77,6 +77,57 @@ Verify containment, tracking, file identity and links at deletion. Preserve ambi
 locked, interrupted and failed work. Never delete by age, extension or ignore rule alone.
 Report historical candidates separately with savings, consumers and recovery needs.
 
+## Develop a subproject independently
+
+Register an owner, purpose, interfaces, protected paths, milestones and approval
+boundary in the project index. Link the contract, roadmap, evidence and handoff.
+Prefer existing implementations and tests. Isolate adapters and fixtures from
+frozen production trees. Compare staged, unstaged and untracked paths before and
+after. Require a separate integration decision where the owner has deferred it.
+Plan the merge, rollback, platform checks and retirement of temporary adapters
+before development. Deep-clean only after the merged workflow passes and its
+remaining dependencies have been reviewed.
+
+Group task notes and inventories by development round and date. For dated records
+use an unambiguous YYYYMMDD before the extension. Preserve machine-required names,
+content addresses, tool entry points and archive internals unless their consumers
+can migrate together. Update incoming links, indexes, scripts, manifests and
+tests together. Verify a real reader and a replay from the new location.
+At a pause, record what passed, failed, was deferred or interrupted, the relevant
+revision, and the next command with its expected observation.
+
+## Design disposal with each verification case
+
+1. Before generating data, define the physical or functional family, newest
+   completed variant, controls, independent reference, fixed settings, acceptance
+   per observable and resource comparisons. Do not replace a failing fixture
+   with an easier variant. Record attempts and deferrals under local rules.
+2. List each producer and downstream reader. Mark durable inputs, generated
+   prerequisites, shared dependencies, minimal evidence and transient outputs.
+   Declare a byte budget, exact scratch names, cleanup trigger and recovery
+   command. Keep one pinned runtime per compatible environment. Resolve it
+   locally per process. Never replicate it into every case.
+3. Exercise the case and controls in a fresh owned directory. Check effective
+   settings, hashes, exit status and meaningful outputs. Record the command,
+   source and tool identities, decision and performance in a compact record.
+   Close databases and join child processes. Automate removal of declared scratch
+   at successful closeout through the project runner. Fail closed on changed
+   inputs or evidence, unknown files, links, active writers or incomplete runs.
+   Verify the residual inventory and budget. Test the actual trigger with a
+   passing case, a refusal and a legitimate retained dependency.
+4. For authorized backlog cleanup, rank families by unique storage. Trace
+   dependencies across families before removing old variants. Keep the newest
+   complete case and its controls per distinct fixture under the agreed policy.
+   A generated intermediate with a live consumer is an input. Verify regeneration
+   without old results, including controls and failure guards. Preserve unresolved
+   prerequisites. Share byte-identical objects by digest. Group similar bytes
+   losslessly only when worthwhile. Validate every restored member and preserve
+   the path map. Remove an object only after its last reference is retired.
+5. Rerun from the retained set. Record removals, remaining paths, replay gaps,
+   before and after bytes including indexes, and the measurement method.
+   Separate logical size from physical savings. Never pass a budget by moving
+   outputs into an unmeasured store. Report proposed policy changes separately.
+
 ## Verify and hand off
 
 Run the normal user-facing workflow and inspect its output. For cleanup, exercise success,
